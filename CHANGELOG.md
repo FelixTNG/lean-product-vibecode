@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.6 — 2026-08-10
+
+- CI: set `DATABASE_URL` before `npm ci` so Prisma generate does not fail on GitHub
+- Dependabot: ignore TypeScript major until eslint supports 7
+
 ## 0.1.5 — 2026-08-10
 
 - README: what this repo is, what problem it solves, constraints, how it helps — still short, not a Semantica-length dump

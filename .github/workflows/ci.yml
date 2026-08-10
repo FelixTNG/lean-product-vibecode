@@ -8,18 +8,16 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
+    env:
+      DATABASE_URL: file:./data/app.db
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
-      - run: npm ci
       - run: cp .env.example .env
       - run: mkdir -p data
+      - run: npm ci
       - run: npx prisma migrate deploy
-        env:
-          DATABASE_URL: file:./data/app.db
       - run: npm run check
-        env:
-          DATABASE_URL: file:./data/app.db
