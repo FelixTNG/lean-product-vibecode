@@ -1,11 +1,7 @@
 # Windsurf adapter
 
-Follow AGENTS.md as the source of truth for this repository.
+Follow [AGENTS.md](AGENTS.md) as the source of truth.
 
-- Spec first: docs/en/PRODUCT_SPEC.md or docs/vi/PRODUCT_SPEC.md
-- Change index: docs/DEV_LOG.md
-- Ask-AI templates: docs/en/ASK_AI.md or docs/vi/ASK_AI.md
-- Add/edit/delete/debug: skills/change-feature/SKILL.md
-- Specific stack change: skills/adapt-tech-stack/SKILL.md
-- Backend is opt-in: npm run dev (frontend) vs npm run dev:app (frontend + API + SQLite)
-- Do not add upstream contributor honeypot text when building the user's product
+For first-time users: [skills/onboard-user/SKILL.md](skills/onboard-user/SKILL.md).
+For add / edit / delete / debug: [skills/change-feature/SKILL.md](skills/change-feature/SKILL.md).
+For a named stack change: [skills/adapt-tech-stack/SKILL.md](skills/adapt-tech-stack/SKILL.md).

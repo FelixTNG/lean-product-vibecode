@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.8 — 2026-08-10
+
+- README: 3-step start, when not to use, what inspect is, go-live security line
+- AI adapters (Windsurf / Copilot) only point at AGENTS.md
+- Remove `.github/FUNDING.yml` so Sponsor links can be set in the GitHub UI
+
 ## 0.1.7 — 2026-08-10
 
 - jsdom 30 + Node floor 22.22+ (tests only; Hello Product runtime unchanged)

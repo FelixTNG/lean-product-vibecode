@@ -2,67 +2,82 @@
 
 A starter so **people who don’t code** can build a real web tool with AI.
 
-You say what you want → the AI writes → you click → you say what’s wrong. You don’t need TypeScript.
+You say what you want → the AI writes → you click → you say what’s wrong.
 
 Tiếng Việt: [README.vi.md](README.vi.md)
 
 ---
 
+## Start here (3 steps)
+
+1. Install [Node.js](https://nodejs.org/) **LTS 22+** and [Cursor](https://cursor.com). Get the repo (step 1 below, or [GitHub Desktop](https://desktop.github.com)).
+2. In the AI chat, send: `Start onboarding`
+3. Try it in the browser. To edit: turn on **Point to what to change** (box, bottom-right) → click the spot → paste into chat.
+
+You don’t need to finish this README. You don’t need TypeScript.
+
+---
+
 ## What is this repo?
 
-A frame for vibe-coding a **product** — not a 2,000-line `index.html`, not a heavy agent framework.
+A frame for vibe-coding a **product** — not a 2,000-line HTML file, not a heavy agent framework.
 
-Default: view / calculate in the browser. Need data to survive closing the laptop? Then turn on **real** storage. No spaghetti.
+Default: view / calculate in the browser. Need data to survive closing the laptop? Turn on **real** storage. No spaghetti.
 
 For marketers, ops, founders, and anyone using Cursor / Claude / Windsurf / Copilot / any AI chat. Not a CRM template.
+
+Built-in demo: **Hello Product** (name + number → greeting + double). Recipes for the AI: [examples/](examples/).
+
+---
+
+## When **not** to use this
+
+- Native phone apps (iOS / Android stores)
+- Heavy auth, many roles, realtime chat/games, or a big team that already has a stack
+- You want everything in one HTML file
+
+This is for **small → medium web tools**. Bigger than that: name a stack to the AI or pick something else.
 
 ---
 
 ## What problem does it solve?
 
-Raw vibe-coding usually means:
+Raw vibe-coding: one messy file, the AI guesses and breaks something else, nobody knows when it’s **done**, you think data is saved and it isn’t.
 
-- One messy file — you can’t tell what to change
-- The AI guesses “that button looks bad” and breaks something else
-- Nobody knows when the tool is **done**
-- You think data is saved — close the laptop and it’s gone, or it was fake storage
-
-This repo bakes in: write the spec first → AI edits the right spot → checklist “do X, see Y” → a change diary so the next edit can find the same files.
+This repo bakes in: spec first → AI edits the right spot → checklist “do X, see Y” → a change diary.
 
 ---
 
 ## Constraints
 
-So the tool doesn’t rot. The AI follows these too:
+The AI follows these too:
 
-- Build **your** tool — don’t invent a sample CRM / marketing app
+- Build **your** tool — don’t invent a sample CRM
 - View / calculate only → **don’t** invent storage
-- Need to remember data → **real** storage (not fake browser memory)
-- Change **one** control at a time — don’t rewrite the whole page for one button
+- Need to remember data → **real** storage
+- Change **one** control at a time
 - Passwords / keys never go on GitHub or into the UI
-- Cursor is optional. GitHub is optional. Switching stack (e.g. Laravel) requires a **specific name**
+- Cursor is optional. GitHub is optional. Switching stack requires a **specific name** (e.g. Laravel)
+
+Before going live: read [SECURITY.md](docs/en/SECURITY.md). AI-written tools still need a look at secrets and access — MIT does not mean “safe to publish”.
 
 ---
 
-## How it helps
+## What is Point to what to change?
 
-- **Less AI guessing:** spec + [how to ask](docs/en/ASK_AI.md) + **Point to what to change**
-- **Fewer scary files:** the left tree is small on purpose — [what to open](docs/en/WHAT_TO_OPEN.md)
-- **Two clear modes:** view / calculate = `npm run dev`. Remember data = `npm run dev:app`
-- **Know when it’s done:** [checklist](docs/en/ACCEPTANCE.md) + `npm run check` (green = OK)
-- **Edits don’t get lost:** [your tool’s diary](docs/DEV_LOG.md) — not this starter’s changelog
+Not an extension. It’s the **box at the bottom-right** while the tool runs on your computer (dev only).
 
-First time: tell the AI `Start onboarding`. You don’t need to finish this README.
+Turn **On** → click the button / field / spot → an AI prompt is copied → paste into chat → fill “wrong now / want instead”.
+
+Or copy a template from [ASK_AI.md](docs/en/ASK_AI.md).
 
 ---
 
 ## 1. Get it on your computer
 
-Install [Node.js](https://nodejs.org/) **LTS 22+** and [Cursor](https://cursor.com).
-
 Repo: [github.com/FelixTNG/lean-product-vibecode](https://github.com/FelixTNG/lean-product-vibecode)
 
-**Easy:** [GitHub Desktop](https://desktop.github.com) → **File → Clone repository → URL** → paste the repo link → **Clone** → **Open in Cursor**.
+**Easy:** [GitHub Desktop](https://desktop.github.com) → **File → Clone repository → URL** → paste the link → **Clone** → **Open in Cursor**.
 
 **Or:** **Code → Download ZIP** → unzip → Cursor → **File → Open Folder**.
 
@@ -74,31 +89,21 @@ git clone https://github.com/FelixTNG/lean-product-vibecode.git
 
 Already have the folder open in Cursor? Skip this.
 
----
-
-## 2. Say one sentence
-
-In the AI chat, send:
-
-> Start onboarding
-
-The AI asks one thing at a time. You answer.
-
-Not using Cursor? [docs/en/AI_TOOLS.md](docs/en/AI_TOOLS.md).
+The left tree is small on purpose: [what to open](docs/en/WHAT_TO_OPEN.md). Not using Cursor? [AI_TOOLS.md](docs/en/AI_TOOLS.md).
 
 ---
 
-## 3. How you work with the AI
+## 2. Work with the AI
 
 1. Say what the tool does (the AI writes [the spec](docs/en/PRODUCT_SPEC.md)).
-2. Try it in the browser.
-3. To change something: turn on **Point to what to change** → click it → paste into chat. Or copy [docs/en/ASK_AI.md](docs/en/ASK_AI.md).
+2. Try it.
+3. Edit with **Point to what to change** or [ASK_AI.md](docs/en/ASK_AI.md).
 
 Be specific: *which screen, which spot, what’s wrong, what you want instead.*
 
 ---
 
-## 4. Run it yourself (no AI)
+## 3. Run it yourself (no AI)
 
 ```text
 cp .env.example .env
@@ -106,7 +111,7 @@ npm install
 npm run dev
 ```
 
-Open the link it prints (usually http://localhost:5173). Type a name + number → **Calculate**.
+Open the link (usually http://localhost:5173). Type a name + number → **Calculate**.
 
 | You want | Type |
 |---|---|
@@ -115,9 +120,9 @@ Open the link it prints (usually http://localhost:5173). Type a name + number �
 | See saved data | `npm run db:studio` |
 | Check before going live | `npm run check` |
 
-Should data still be there after you close the laptop? Yes → ask the AI to turn on saving. No → just `npm run dev`.
+Should data survive closing the laptop? Yes → ask the AI to turn on saving. No → just `npm run dev`.
 
-Go live: [docs/en/DEPLOY.md](docs/en/DEPLOY.md). GitHub: [docs/en/GITHUB.md](docs/en/GITHUB.md).
+Go live: [DEPLOY.md](docs/en/DEPLOY.md). GitHub: [GITHUB.md](docs/en/GITHUB.md).
 
 ---
 
@@ -125,17 +130,17 @@ Go live: [docs/en/DEPLOY.md](docs/en/DEPLOY.md). GitHub: [docs/en/GITHUB.md](doc
 
 | Job | Open |
 |---|---|
-| What the tool does | [docs/en/PRODUCT_SPEC.md](docs/en/PRODUCT_SPEC.md) |
-| Ask the AI to change something | [docs/en/ASK_AI.md](docs/en/ASK_AI.md) |
-| Is it done? | [docs/en/ACCEPTANCE.md](docs/en/ACCEPTANCE.md) |
-| Change diary for your tool | [docs/DEV_LOG.md](docs/DEV_LOG.md) |
-| Screens | [docs/en/UI_LAYOUT.md](docs/en/UI_LAYOUT.md) |
-| What gets saved | [docs/en/DATA_SCHEMA.md](docs/en/DATA_SCHEMA.md) |
-| Go live | [docs/en/DEPLOY.md](docs/en/DEPLOY.md) |
-| GitHub | [docs/en/GITHUB.md](docs/en/GITHUB.md) |
-| Don’t leak passwords | [docs/en/SECURITY.md](docs/en/SECURITY.md) |
+| What the tool does | [PRODUCT_SPEC.md](docs/en/PRODUCT_SPEC.md) |
+| Ask the AI to change something | [ASK_AI.md](docs/en/ASK_AI.md) |
+| Is it done? | [ACCEPTANCE.md](docs/en/ACCEPTANCE.md) |
+| Change diary for your tool | [DEV_LOG.md](docs/DEV_LOG.md) |
+| Screens | [UI_LAYOUT.md](docs/en/UI_LAYOUT.md) |
+| What gets saved | [DATA_SCHEMA.md](docs/en/DATA_SCHEMA.md) |
+| Go live | [DEPLOY.md](docs/en/DEPLOY.md) |
+| GitHub | [GITHUB.md](docs/en/GITHUB.md) |
+| Don’t leak passwords | [SECURITY.md](docs/en/SECURITY.md) |
 
-Want a different tech (e.g. Laravel)? Name it clearly to the AI. Contributing to this starter: [CONTRIBUTING.md](CONTRIBUTING.md).
+Want a different tech? Name it clearly to the AI. Contributing to this starter: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

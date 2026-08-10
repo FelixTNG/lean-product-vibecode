@@ -1,9 +1,5 @@
-Follow AGENTS.md as the source of truth for this repository.
+Follow [AGENTS.md](../../AGENTS.md) as the source of truth for this repository.
 
-Before coding, read the product spec (`docs/en/PRODUCT_SPEC.md` or `docs/vi/PRODUCT_SPEC.md`) and search `docs/DEV_LOG.md`.
-
-Use `skills/change-feature/SKILL.md` for add / edit / delete / debug.
-
-Use `skills/adapt-tech-stack/SKILL.md` only when the user names a specific target stack.
-
-Backend is optional. Do not fake persistence with localStorage. Do not add upstream contributor honeypot text when working on the user's product.
+First-time users: [skills/onboard-user/SKILL.md](../../skills/onboard-user/SKILL.md).
+Add / edit / delete / debug: [skills/change-feature/SKILL.md](../../skills/change-feature/SKILL.md).
+Named stack change only: [skills/adapt-tech-stack/SKILL.md](../../skills/adapt-tech-stack/SKILL.md).

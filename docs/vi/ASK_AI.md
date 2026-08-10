@@ -1,6 +1,6 @@
 # Nhờ AI sửa
 
-Cách nhanh: đang chạy tool → bật **Point to what to change** → click chỗ cần sửa → dán vào chat → điền 2 dòng cuối.
+Cách nhanh: chạy tool trên máy → hộp **Point to what to change** góc phải (không phải extension) → bật On → click chỗ cần sửa → dán vào chat → điền 2 dòng cuối.
 
 Hoặc copy khung dưới. Có ảnh thì đính kèm.
 

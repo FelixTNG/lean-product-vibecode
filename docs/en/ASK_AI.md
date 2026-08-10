@@ -1,6 +1,6 @@
 # Ask the AI to change something
 
-Fast way: with the tool running → turn on **Point to what to change** → click the spot → paste into chat → fill the last two lines.
+Fast way: with the tool running on your computer → **Point to what to change** box (bottom-right, not an extension) → turn On → click the spot → paste into chat → fill the last two lines.
 
 Or copy a box below. Attach a screenshot if you have one.
 

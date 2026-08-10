@@ -2,69 +2,84 @@
 
 Starter để **người không biết code** tự build web-tool thật cùng AI.
 
-Bạn nói muốn tool gì → AI viết → bạn bấm thử → chỗ sai thì nói. Không cần biết TypeScript.
+Bạn nói muốn tool gì → AI viết → bạn bấm thử → chỗ sai thì nói.
 
 Tiếng Anh: [README.md](README.md)
 
 ---
 
+## Bắt đầu (3 bước)
+
+1. Cài [Node.js](https://nodejs.org/) **LTS 22+** và [Cursor](https://cursor.com). Kéo repo về (mục 1 bên dưới, hoặc [GitHub Desktop](https://desktop.github.com)).
+2. Mở chat AI, gửi: `Bắt đầu onboarding`
+3. Bấm thử trên trình duyệt. Sửa: bật **Point to what to change** (hộp góc phải) → click chỗ đó → dán vào chat.
+
+Không cần đọc hết README. Không cần biết TypeScript.
+
+---
+
 ## Repo này là gì?
 
-Khung sẵn để vibe-code **sản phẩm**, không phải file `index.html` 2.000 dòng, không phải agent framework nặng.
+Khung vibe-code **sản phẩm** — không phải file HTML 2.000 dòng, không phải agent framework nặng.
 
-Mặc định chỉ cần xem / tính trên trình duyệt. Cần nhớ dữ liệu sau khi tắt máy thì mới bật chỗ lưu thật. Không spaghetti.
+Mặc định: xem / tính trên trình duyệt. Cần nhớ dữ liệu sau khi tắt máy → chỗ lưu **thật**. Không spaghetti.
 
 Dành cho marketer, ops, founder, và ai dùng Cursor / Claude / Windsurf / Copilot / chat AI bất kỳ. Không phải template CRM.
+
+Demo sẵn: **Hello Product** (nhập tên + số → lời chào + nhân đôi). Mẫu cho AI copy: [examples/](examples/).
+
+---
+
+## Khi nào **không** dùng
+
+- App điện thoại native (cửa hàng iOS / Android)
+- Cần đăng nhập nhiều vai trò, realtime (chat/game), hoặc hệ thống lớn đã có team engineer
+- Muốn nhét hết vào một file HTML
+
+Cái này làm **web-tool nhỏ → vừa**. Lớn hơn thì nói rõ với AI hoặc chọn stack khác.
 
 ---
 
 ## Giải quyết vấn đề gì?
 
-Vibe-code “trần” thường ra:
+Vibe-code “trần” thường ra: một file rối, AI đoán rồi hỏng chỗ khác, không biết **xong chưa**, tưởng đã lưu mà tắt máy là mất.
 
-- Một file rối, sửa không biết đụng chỗ nào
-- AI đoán “cái nút xấu” rồi hỏng chỗ khác
-- Không biết tool **xong chưa**
-- Tưởng đã lưu dữ liệu — thật ra tắt máy là mất, hoặc giả lưu lung tung
-
-Repo này gài sẵn: mô tả sản phẩm trước → AI sửa đúng chỗ → checklist “làm X thì thấy Y” → nhật ký sửa để lần sau còn tìm được.
+Repo gài sẵn: mô tả sản phẩm trước → AI sửa đúng chỗ → checklist “làm X thì thấy Y” → nhật ký sửa.
 
 ---
 
 ## Ràng buộc
 
-Để tool không nát. AI cũng phải theo:
+AI cũng phải theo:
 
-- Viết **tool của bạn**, không nhét CRM / marketing mẫu
+- Viết **tool của bạn**, không nhét CRM mẫu
 - Chỉ tính / hiện ra → **không** bịa chỗ lưu
-- Cần nhớ dữ liệu → chỗ lưu **thật** (không giả bằng nhớ tạm trên trình duyệt)
-- Một lần sửa **một** chỗ — không viết lại cả trang vì một nút
+- Cần nhớ dữ liệu → chỗ lưu **thật**
+- Một lần sửa **một** chỗ
 - Mật khẩu / key không lên GitHub, không dán vào giao diện
-- Cursor không bắt buộc. GitHub không bắt buộc. Đổi công nghệ (vd. Laravel) thì phải **nói rõ tên**
+- Cursor không bắt buộc. GitHub không bắt buộc. Đổi công nghệ thì **nói rõ tên** (vd. Laravel)
+
+Trước khi đưa lên mạng: đọc [SECURITY.md](docs/vi/SECURITY.md). Tool do AI viết vẫn cần xem mật khẩu / quyền truy cập — MIT không = “an toàn để public”.
 
 ---
 
-## Giúp tối ưu thế nào?
+## Point to what to change là gì?
 
-- **AI bớt đoán:** spec + [cách nhờ sửa](docs/vi/ASK_AI.md) + bấm **Point to what to change**
-- **Bớt sợ file:** cây bên trái cố ý ít — [chỉ mở những chỗ này](docs/vi/BAN_CHI_CAN_NHIN.md)
-- **Hai chế độ rõ:** xem / tính = `npm run dev`. Nhớ dữ liệu = `npm run dev:app`
-- **Biết lúc nào xong:** [checklist](docs/vi/ACCEPTANCE.md) + `npm run check` (xanh = ổn)
-- **Sửa không lạc:** [nhật ký tool của bạn](docs/DEV_LOG.md) — không phải changelog starter này
+Không phải extension. Là **hộp góc phải dưới** khi chạy tool trên máy (chỉ lúc dev).
 
-Lần đầu: nói với AI một câu `Bắt đầu onboarding`. Không cần đọc hết README.
+Bật **On** → click nút / ô / chỗ cần sửa → đoạn nhờ AI được copy → dán vào chat → điền “đang sai / muốn ra sao”.
+
+Hoặc copy khung trong [ASK_AI.md](docs/vi/ASK_AI.md).
 
 ---
 
 ## 1. Kéo về máy
 
-Cài [Node.js](https://nodejs.org/) bản **LTS 22+** và [Cursor](https://cursor.com).
-
 Repo: [github.com/FelixTNG/lean-product-vibecode](https://github.com/FelixTNG/lean-product-vibecode)
 
-**Cách dễ:** [GitHub Desktop](https://desktop.github.com) → **File → Clone repository → URL** → dán link repo → **Clone** → **Open in Cursor**.
+**Cách dễ:** [GitHub Desktop](https://desktop.github.com) → **File → Clone repository → URL** → dán link → **Clone** → **Open in Cursor**.
 
-**Hoặc:** nút **Code → Download ZIP** → giải nén → Cursor → **File → Open Folder**.
+**Hoặc:** **Code → Download ZIP** → giải nén → Cursor → **File → Open Folder**.
 
 **Hoặc terminal:**
 
@@ -72,33 +87,23 @@ Repo: [github.com/FelixTNG/lean-product-vibecode](https://github.com/FelixTNG/le
 git clone https://github.com/FelixTNG/lean-product-vibecode.git
 ```
 
-Đã mở folder trong Cursor thì bỏ qua mục này.
+Đã mở folder trong Cursor thì bỏ qua.
+
+Cây file bên trái cố ý ít: [chỉ mở những chỗ này](docs/vi/BAN_CHI_CAN_NHIN.md). Không dùng Cursor? [AI_TOOLS.md](docs/vi/AI_TOOLS.md).
 
 ---
 
-## 2. Chỉ nói một câu
+## 2. Làm với AI
 
-Mở chat AI, gửi:
-
-> Bắt đầu onboarding
-
-AI hỏi từng bước. Bạn trả lời.
-
-Không dùng Cursor? [docs/vi/AI_TOOLS.md](docs/vi/AI_TOOLS.md).
-
----
-
-## 3. Bạn làm gì với AI
-
-1. Nói tool làm việc gì (AI ghi vào [mô tả sản phẩm](docs/vi/PRODUCT_SPEC.md)).
-2. Bấm thử trên trình duyệt.
-3. Muốn sửa: bật **Point to what to change** → click chỗ đó → dán vào chat. Hoặc copy [docs/vi/ASK_AI.md](docs/vi/ASK_AI.md).
+1. Nói tool làm gì (AI ghi [mô tả sản phẩm](docs/vi/PRODUCT_SPEC.md)).
+2. Bấm thử.
+3. Sửa bằng **Point to what to change** hoặc [ASK_AI.md](docs/vi/ASK_AI.md).
 
 Nói rõ: *màn nào, chỗ nào, đang sai gì, muốn ra sao.*
 
 ---
 
-## 4. Tự chạy (nếu không nhờ AI)
+## 3. Tự chạy (nếu không nhờ AI)
 
 ```text
 copy .env.example .env
@@ -106,7 +111,7 @@ npm install
 npm run dev
 ```
 
-Mở link hiện ra (thường http://localhost:5173). Nhập tên + số → **Calculate**.
+Mở link (thường http://localhost:5173). Nhập tên + số → **Calculate**.
 
 | Bạn muốn | Gõ |
 |---|---|
@@ -115,9 +120,9 @@ Mở link hiện ra (thường http://localhost:5173). Nhập tên + số → **
 | Xem dữ liệu đã lưu | `npm run db:studio` |
 | Kiểm tra trước khi đưa lên mạng | `npm run check` |
 
-Cần nhớ dữ liệu sau khi tắt máy không? Có → bảo AI bật lưu. Không → chỉ `npm run dev`.
+Cần nhớ dữ liệu sau khi tắt máy? Có → bảo AI bật lưu. Không → chỉ `npm run dev`.
 
-Đưa lên mạng: [docs/vi/DEPLOY.md](docs/vi/DEPLOY.md). Đẩy lên GitHub: [docs/vi/GITHUB.md](docs/vi/GITHUB.md).
+Đưa lên mạng: [DEPLOY.md](docs/vi/DEPLOY.md). GitHub: [GITHUB.md](docs/vi/GITHUB.md).
 
 ---
 
@@ -125,17 +130,17 @@ Cần nhớ dữ liệu sau khi tắt máy không? Có → bảo AI bật lưu. 
 
 | Việc | Mở |
 |---|---|
-| Tool này làm gì | [docs/vi/PRODUCT_SPEC.md](docs/vi/PRODUCT_SPEC.md) |
-| Nhờ AI sửa | [docs/vi/ASK_AI.md](docs/vi/ASK_AI.md) |
-| Xong chưa? | [docs/vi/ACCEPTANCE.md](docs/vi/ACCEPTANCE.md) |
-| Nhật ký sửa tool của bạn | [docs/DEV_LOG.md](docs/DEV_LOG.md) |
-| Màn hình | [docs/vi/UI_LAYOUT.md](docs/vi/UI_LAYOUT.md) |
-| Dữ liệu lưu gì | [docs/vi/DATA_SCHEMA.md](docs/vi/DATA_SCHEMA.md) |
-| Đưa lên mạng | [docs/vi/DEPLOY.md](docs/vi/DEPLOY.md) |
-| GitHub | [docs/vi/GITHUB.md](docs/vi/GITHUB.md) |
-| Đừng lộ mật khẩu | [docs/vi/SECURITY.md](docs/vi/SECURITY.md) |
+| Tool này làm gì | [PRODUCT_SPEC.md](docs/vi/PRODUCT_SPEC.md) |
+| Nhờ AI sửa | [ASK_AI.md](docs/vi/ASK_AI.md) |
+| Xong chưa? | [ACCEPTANCE.md](docs/vi/ACCEPTANCE.md) |
+| Nhật ký sửa tool của bạn | [DEV_LOG.md](docs/DEV_LOG.md) |
+| Màn hình | [UI_LAYOUT.md](docs/vi/UI_LAYOUT.md) |
+| Dữ liệu lưu gì | [DATA_SCHEMA.md](docs/vi/DATA_SCHEMA.md) |
+| Đưa lên mạng | [DEPLOY.md](docs/vi/DEPLOY.md) |
+| GitHub | [GITHUB.md](docs/vi/GITHUB.md) |
+| Đừng lộ mật khẩu | [SECURITY.md](docs/vi/SECURITY.md) |
 
-Muốn đổi công nghệ (vd. Laravel)? Nói **rõ tên** với AI. Góp code vào starter gốc: [CONTRIBUTING.md](CONTRIBUTING.md).
+Muốn đổi công nghệ? Nói **rõ tên** với AI. Góp code vào starter gốc: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
