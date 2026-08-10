@@ -1,0 +1,13 @@
+{
+  "workbench.startupEditor": "readme",
+  "explorer.compactFolders": true,
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/dist": true,
+    "**/generated": true,
+    "**/coverage": true,
+    "**/.vite": true,
+    "**/*.db": true,
+    "**/*.db-journal": true
+  }
+}

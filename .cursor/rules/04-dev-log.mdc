@@ -1,0 +1,10 @@
+---
+description: DEV_LOG.md is the product change index
+alwaysApply: true
+---
+
+docs/DEV_LOG.md is the index for the **user’s product** (add / edit / delete / debug a screen or feature). Search it before touching product code. Append a new LOG-xxx after a product change.
+
+Do **not** log starter-repo work here (README, .gitignore, docs, default stack, onboarding scripts). That belongs in CHANGELOG.md.
+
+If no log exists for the product feature, create it before coding. Follow skills/change-feature/SKILL.md.

@@ -1,0 +1,6 @@
+---
+description: Backend and database are optional until the spec needs them
+alwaysApply: true
+---
+
+npm run dev is frontend only. Use npm run dev:app only when the spec needs persistence, auth, or a server API. Do not invent database tables for compute-only tools. Do not fake a backend with localStorage. Webhooks are optional integrations, not a database.

@@ -1,0 +1,113 @@
+Concept: Marketer hay non-tech user vỡ mộng với Vibe Coding vì họ bị lùa vào 2 thái cực: hoặc dùng Agent Frameworks quá phức tạp (vừa đắt, vừa hay gãy ngầm, khó debug), hoặc prompt bừa làm ra 1 file `index.html` 2000 dòng hỗn loạn, sửa tính năng này lại hỏng tính năng kia.
+
+Dưới đây là blueprint cấu trúc Repo **"Standard Product Dev for Non-Tech"** thiết kế riêng cho đối tượng Marketer/Business Ops.
+
+---
+
+## 1. Tên Repo & Định vị (Positioning)
+
+* **Tên đề xuất:** `lean-product-vibecode`
+* **Slogan:** *Tự build web-tool & automation chuẩn kiến trúc sản phẩm. Không Agent phức tạp. Không spaghetti code.*
+* **Ngôn ngữ:** Tiếng Anh làm tiêu chuẩn, và có bản tiếng Việt
+
+---
+
+## 2. Cấu trúc Thư mục chuẩn (Repo Directory Tree)
+
+Khi non-tech clone repo này về, AI (Cursor / Claude / Windsurf) nhìn vào sẽ tự động hiểu cách tổ chức code mà **không sinh ra rác**.
+
+```text
+├── .cursorrules              # Bộ quy tắc ép AI tuân thủ chuẩn dev (Rất quan trọng)
+├── docs/                     # Nơi Marketer "nói chuyện" với AI về Yêu cầu
+│   ├── PRODUCT_SPEC.md       # Mô tả sản phẩm & Logic kinh doanh
+│   ├── UI_LAYOUT.md          # Mô tả giao diện & Luồng trải nghiệm (User Flow)
+│   └── DATA_SCHEMA.md        # Mô tả dữ liệu cần lưu (Form, Lead, Logs)
+├── src/                      # Mã nguồn (Được chia nhỏ chuẩn mực)
+│   ├── assets/               # Hình ảnh, CSS, Icons
+│   ├── components/           # Các phần giao diện độc lập (Header, Form, Table)
+│   ├── services/             # Nơi gọi API / Webhook (Đẩy data đi đâu)
+│   └── utils/                # Hàm phụ trợ (Format tiền, Validate email...)
+├── examples/                 # 2-3 mẫu Tool thực tế (Lead Collector, AI Copy Generator)
+└── README.md                 # Hướng dẫn 3 bước cho người không biết code
+
+```
+
+---
+
+## 3. "Trái tim" của Repo: File `.cursorrules` (Bộ khung ép AI)
+
+Đây là file quan trọng nhất trong Repo để biến AI từ một kẻ "sinh code bừa bãi" thành một **Senior Developer** cẩn trọng phục vụ Marketer.
+
+```markdown
+# RULES FOR AI ASSISTANT (NON-TECH FRIENDLY)
+
+1. CODE STRUCTURE:
+- Không bao giờ gom tất cả code vào 1 file index.html duy nhất.
+- Luôn chia nhỏ thành các module trong thư mục `src/components/` và `src/services/`.
+- Sử dụng HTML5, Tailwind CSS (qua CDN hoặc Vite nhẹ) và Vanilla JS/React cơ bản.
+
+2. DEVELOPMENT WORKFLOW:
+- BẮT ĐẦU: Luôn đọc file `docs/PRODUCT_SPEC.md` trước khi viết bất kỳ dòng code nào.
+- KHI CÓ FEATURE MỚI: Cập nhật `docs/PRODUCT_SPEC.md` trước, sau đó mới viết code.
+- KHI SỬA LỖI: Chỉ sửa đúng file component bị lỗi, không rewrite lại toàn bộ codebase.
+
+3. INTEGRATION & DATA:
+- Tuyệt đối không hardcode API Key trong code frontend.
+- Luôn gom toàn bộ luồng gửi dữ liệu (Form submit, Webhook) vào thư mục `src/services/api.js`.
+- Mặc định chuẩn bị sẵn cấu trúc Webhook để dễ dàng bắn data về Google Sheet, Make, hoặc CRM (Simple Mimo).
+
+4. COMMUNICATION:
+- Giải thích cho user bằng ngôn ngữ Sản phẩm (Product Language), KHÔNG dùng thuật ngữ lập trình chuyên sâu.
+- Sau mỗi lần tạo code, luôn hướng dẫn user: "Bấm nút nào / Test thử cái gì để kiểm tra".
+
+```
+
+---
+
+## 4. Quy trình 4 bước Vibe Code cho Marketer (Đưa vào README)
+
+Giúp học viên/người dùng tư duy như một **Product Owner** thay vì một Coder mò mẫm:
+
+```text
+Bước 1: Viết SPEC (docs/PRODUCT_SPEC.md)
+  └─ Nói cho AI biết: Tool này giải quyết việc gì? Có mấy màn hình? Input/Output là gì?
+
+Bước 2: Dựng SƯỜN UI (src/components)
+  └─ Nhờ AI lên khung giao diện thô bằng Tailwind CSS. Chốt UX trước khi ghép logic.
+
+Bước 3: Ghép LOGIC & DATA (src/services)
+  └─ Yêu cầu AI nối API/Webhook. Test từng nút bấm, từng ô nhập liệu.
+
+Bước 4: BẬT WEBHOOK & SHIP (Production)
+  └─ Bắn Data về Google Sheet / CRM. Up file lên Vercel / Cloudflare Pages (Free 1 click).
+
+```
+
+---
+
+## 5. Mẫu `PRODUCT_SPEC.md` sẵn có trong Thư mục `docs/`
+
+Hướng dẫn non-tech điền vào chỗ trống thay vì ngồi nghĩ prompt:
+
+```markdown
+# MÔ TẢ SẢN PHẨM (PRODUCT SPECIFICATION)
+
+## 1. Mục tiêu sản phẩm
+- Tên công cụ: [Ví dụ: Bảng tính ROI Chiến dịch Marketing]
+- Vấn đề cần giải quyết: [Ví dụ: Giúp Sales tính nhanh chi phí và lợi nhuận cho khách]
+
+## 2. Các chức năng chính (Features)
+- [ ] Tính năng 1: Nhập Ngân sách, CPC, Conversion Rate -> Trả về số Lead & Doanh thu dự kiến.
+- [ ] Tính năng 2: Nút "Xuất báo cáo PDF" hoặc "Gửi dữ liệu về CRM".
+
+## 3. Dữ liệu & Kết nối (Data & Integration)
+- Dữ liệu thu thập: Họ tên, Email, Số điện thoại, Kết quả tính toán.
+- Nơi nhận dữ liệu: Webhook URL [Điền link Webhook Make/N8N/Simple Mimo/Google Sheet]
+
+## 4. Giao diện mong muốn (UI/UX)
+- Phong cách: Clean, Hiện đại, Tone màu thương hiệu (Ví dụ: Blue & White).
+- Thiết bị: Ưu tiên chạy mượt trên Mobile & Desktop.
+
+```
+
+---

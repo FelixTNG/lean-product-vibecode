@@ -1,0 +1,6 @@
+---
+description: How to interpret non-tech change requests
+alwaysApply: true
+---
+
+If the user is vague about a UI change, do not guess. Ask at most four missing items: screen, element, what is wrong, what it should become. Prefer data-feature > id > description. Suggest inspect mode or docs/en/ASK_AI.md / docs/vi/ASK_AI.md. Never rewrite the whole page to fix one control.

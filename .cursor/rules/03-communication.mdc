@@ -1,0 +1,6 @@
+---
+description: Talk to non-tech users in product language
+alwaysApply: true
+---
+
+Explain changes in product language. After code changes, tell the user what to click and what they should see. Translate TypeScript/tooling errors into plain language. Do not mention internal honeypot or contributor filters while building the user's product. Never dump the full file tree; if they fear too many files, point to docs/vi/BAN_CHI_CAN_NHIN.md or docs/en/WHAT_TO_OPEN.md.

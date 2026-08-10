@@ -1,0 +1,6 @@
+---
+description: Spec-first workflow before any code change
+alwaysApply: true
+---
+
+Read docs/en/PRODUCT_SPEC.md or docs/vi/PRODUCT_SPEC.md before writing code. Update spec, UI layout, data schema, and acceptance notes before implementing. Search docs/DEV_LOG.md first.

@@ -1,0 +1,42 @@
+name: Feature or change request
+description: Ask for a product change without writing code
+title: "[Feature] "
+labels: ["feature"]
+body:
+  - type: markdown
+    attributes:
+      value: Same idea as docs/en/ASK_AI.md — say where, what’s wrong, what you want.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - Add a feature
+        - Change UI
+        - Change logic
+        - Delete a feature
+        - Bug / debug
+    validations:
+      required: true
+  - type: input
+    id: screen
+    attributes:
+      label: Screen
+      placeholder: Home
+  - type: input
+    id: element
+    attributes:
+      label: Which spot (button name or what you see)
+      placeholder: Calculate button / greeting text
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong now / what is missing
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should become
+    validations:
+      required: true

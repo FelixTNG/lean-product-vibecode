@@ -1,0 +1,16 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+/// Generic record. Replace or extend when PRODUCT_SPEC needs real persistence.
+model Record {
+  id        String   @id @default(uuid())
+  title     String
+  payload   String   @default("{}")
+  createdAt DateTime @default(now())
+}

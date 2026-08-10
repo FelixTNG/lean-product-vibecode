@@ -1,0 +1,6 @@
+---
+description: Secrets and frontend/backend boundary
+alwaysApply: true
+---
+
+Never commit .env, API keys, or SQLite database files. Never hardcode secrets in src/. Frontend may only use non-secret VITE_* variables. Tokens and signing secrets belong in server/ and .env.

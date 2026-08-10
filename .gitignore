@@ -1,0 +1,38 @@
+# One file, two jobs:
+# 1) You upload this starter to GitHub
+# 2) Someone clones it, builds their tool, commits to THEIR GitHub
+# Same rules. Do not delete this file.
+
+# Install & build
+node_modules/
+dist/
+dist-ssr/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Secrets — never upload. .env.example is OK.
+.env
+.env.*
+!.env.example
+.env.keys
+*.pem
+
+# Saved data stays on the computer
+/data/*
+!/data/.gitkeep
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Recreated on npm install
+generated/
+.prisma/client
+
+# Junk
+.DS_Store
+Thumbs.db
+*.log
+*.local
+.idea/
