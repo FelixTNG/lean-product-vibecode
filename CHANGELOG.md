@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7 — 2026-08-10
+
+- jsdom 30 + Node floor 22.22+ (tests only; Hello Product runtime unchanged)
+
 ## 0.1.6 — 2026-08-10
 
 - CI: set `DATABASE_URL` before `npm ci` so Prisma generate does not fail on GitHub

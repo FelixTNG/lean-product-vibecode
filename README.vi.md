@@ -58,7 +58,7 @@ Lần đầu: nói với AI một câu `Bắt đầu onboarding`. Không cần �
 
 ## 1. Kéo về máy
 
-Cài [Node.js](https://nodejs.org/) (bấm **LTS**) và [Cursor](https://cursor.com).
+Cài [Node.js](https://nodejs.org/) bản **LTS 22+** và [Cursor](https://cursor.com).
 
 Repo: [github.com/FelixTNG/lean-product-vibecode](https://github.com/FelixTNG/lean-product-vibecode)
 

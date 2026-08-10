@@ -58,7 +58,7 @@ First time: tell the AI `Start onboarding`. You don’t need to finish this READ
 
 ## 1. Get it on your computer
 
-Install [Node.js](https://nodejs.org/) (**LTS**) and [Cursor](https://cursor.com).
+Install [Node.js](https://nodejs.org/) **LTS 22+** and [Cursor](https://cursor.com).
 
 Repo: [github.com/FelixTNG/lean-product-vibecode](https://github.com/FelixTNG/lean-product-vibecode)
 

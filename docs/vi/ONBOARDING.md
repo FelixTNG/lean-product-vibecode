@@ -9,7 +9,7 @@ Dưới đây là kịch bản cho AI. Đi **từng bước**, đợi user xác 
 - Giải thích 3 câu: đây là starter để tự build web-tool; AI viết code; user mô tả sản phẩm và bấm thử.
 - Nếu họ sợ cây file: nói Explorer đã giản; chỉ cần `docs/vi` + `docs/DEV_LOG.md`. Link [BAN_CHI_CAN_NHIN.md](BAN_CHI_CAN_NHIN.md). **Không** dump toàn bộ repo.
 - Nếu họ chưa có folder trên máy: bảo clone https://github.com/FelixTNG/lean-product-vibecode (mục 1 trong `README.vi.md`).
-- Hỏi: đã cài Node 20+ chưa? Đã chạy `npm install` chưa? Trình duyệt đã mở tool chưa?
+- Hỏi: đã cài Node 22+ chưa? Đã chạy `npm install` chưa? Trình duyệt đã mở tool chưa?
 
 ## Bước 1 — Chạy được trên máy
 

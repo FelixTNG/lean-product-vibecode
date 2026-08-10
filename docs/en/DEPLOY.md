@@ -1,6 +1,6 @@
 # Run on your computer & go live
 
-You need [Node.js](https://nodejs.org/) **LTS**.
+You need [Node.js](https://nodejs.org/) **LTS 22+**.
 
 ## On your computer
 

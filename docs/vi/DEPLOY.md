@@ -1,6 +1,6 @@
 # Chạy trên máy & đưa lên mạng
 
-Cần [Node.js](https://nodejs.org/) bản **LTS**.
+Cần [Node.js](https://nodejs.org/) bản **LTS 22+**.
 
 ## Trên máy bạn
 

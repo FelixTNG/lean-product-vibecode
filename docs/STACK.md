@@ -22,6 +22,8 @@ All of the above are free and open source. Prisma Studio locally is free. This s
 
 TypeScript **7** is already on npm `latest`, but `typescript-eslint` still requires `<6.1.0`. We stay on **6.0.3** (newest 6.x) until that peer range moves, otherwise `npm run check` breaks. Do not bump to TS 7 by hand yet.
 
+Node **22.22+** (jsdom 30 for tests). CI uses Node 22.
+
 You only pay if you choose a paid host or a paid managed database.
 
 ## Commands

@@ -9,7 +9,7 @@ Below is the script for the AI. Walk **one step at a time**. Wait until they con
 - Three sentences: this starter builds a real web tool; AI writes code; the user describes the product and clicks to test.
 - If they panic at the file tree: Explorer is simplified; they only need `docs/en` + `docs/DEV_LOG.md`. Link [WHAT_TO_OPEN.md](WHAT_TO_OPEN.md). **Do not** dump the full repo.
 - If they do not have the folder yet: clone https://github.com/FelixTNG/lean-product-vibecode (README step 1).
-- Ask: Node 20+ installed? `npm install` done? App open in the browser?
+- Ask: Node 22+ installed? `npm install` done? App open in the browser?
 
 ## Step 1 — Run locally
 
