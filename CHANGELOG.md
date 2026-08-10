@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.9 — 2026-08-10
+
+- `examples/` recipes in English (shared folder, same language as `README.md`)
+- `docs/STACK.md` title/intro in English
+
 ## 0.1.8 — 2026-08-10
 
 - README: 3-step start, when not to use, what inspect is, go-live security line

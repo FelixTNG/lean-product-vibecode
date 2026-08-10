@@ -1,7 +1,7 @@
-# Recipe: nhớ dữ liệu
+# Recipe: remember data
 
-1. Trong mô tả sản phẩm: **có** cần nhớ dữ liệu. Ghi tiếng thường muốn nhớ gì (tên, email…).
-2. Chạy `npm run dev:app`.
-3. Bảo AI bật lưu + thêm màn xem / xóa.
-4. Mở `npm run db:studio` để *nhìn* dòng vừa lưu.
-5. Đưa lên mạng: bảo AI dùng chỗ lưu trên host — **đừng** để dữ liệu trên Vercel (mất).
+1. In the product spec: data **should** be remembered. Say in plain words what to remember (name, email…).
+2. Run `npm run dev:app`.
+3. Ask the AI to turn on save + add a screen to view / delete.
+4. Open `npm run db:studio` to *see* the saved row.
+5. Going live: ask the AI to use storage on the host — **don’t** keep data on Vercel (it disappears).

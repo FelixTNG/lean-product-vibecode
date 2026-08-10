@@ -1,6 +1,6 @@
-# Recipe: chỉ tính, không lưu
+# Recipe: calculate only, don’t save
 
-1. Trong mô tả sản phẩm: **không** cần nhớ dữ liệu.
-2. Bảo AI thêm ô nhập + nút tính.
-3. Chạy `npm run dev`. **Không** chạy `dev:app`.
-4. Thử: nhập số → bấm → thấy kết quả. Ghi vào checklist xong chưa.
+1. In the product spec: data does **not** need to be remembered.
+2. Ask the AI to add input fields + a calculate button.
+3. Run `npm run dev`. Do **not** run `dev:app`.
+4. Try: enter numbers → click → see the result. Add it to the done checklist.

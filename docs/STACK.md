@@ -1,6 +1,6 @@
-# Công nghệ đang dùng
+# Current stack
 
-Bạn **không cần đọc** file này để dùng tool. Đây là cho AI / khi tò mò.
+You **don’t need** this file to use the tool. It’s for the AI / if you’re curious.
 
 Update this file whenever `adapt-tech-stack` runs.
 

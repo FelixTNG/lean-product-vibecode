@@ -26,7 +26,7 @@ Mặc định: xem / tính trên trình duyệt. Cần nhớ dữ liệu sau khi
 
 Dành cho marketer, ops, founder, và ai dùng Cursor / Claude / Windsurf / Copilot / chat AI bất kỳ. Không phải template CRM.
 
-Demo sẵn: **Hello Product** (nhập tên + số → lời chào + nhân đôi). Mẫu cho AI copy: [examples/](examples/).
+Demo sẵn: **Hello Product** (nhập tên + số → lời chào + nhân đôi). Mẫu cho AI (tiếng Anh): [examples/](examples/).
 
 ---
 

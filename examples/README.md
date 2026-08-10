@@ -1,11 +1,11 @@
-# Mẫu sẵn (copy khi cần)
+# Ready-made recipes (copy when you need them)
 
-Không phải app chạy sẵn. Bảo AI: *làm theo recipe …*
+These are not running apps. Tell the AI: *follow the … recipe*
 
-| Bạn muốn | Mở |
+| You want | Open |
 |---|---|
-| Chỉ tính / hiện ra, không nhớ dữ liệu | [simple-calculator](simple-calculator/README.md) |
-| Nhớ dữ liệu lần sau còn | [persist-with-db](persist-with-db/README.md) |
-| Gửi form sang Sheet / Make / n8n | [form-to-webhook](form-to-webhook/README.md) |
+| Calculate / show only, don’t remember data | [simple-calculator](simple-calculator/README.md) |
+| Remember data next time | [persist-with-db](persist-with-db/README.md) |
+| Send a form to Sheet / Make / n8n | [form-to-webhook](form-to-webhook/README.md) |
 
-Gửi đi chỗ khác ≠ lưu trong tool. Cần cả hai thì nói rõ với AI.
+Sending elsewhere ≠ saving inside the tool. Need both? Say so to the AI.
