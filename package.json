@@ -2,7 +2,7 @@
   "name": "lean-product-vibecode",
   "version": "0.1.0",
   "private": true,
-  "description": "Standard product starter for non-tech vibe coding. Frontend by default. Real backend + DB when you need it.",
+  "description": "Starter for non-tech users to vibe-code a landing page or company website with AI. Form leads → Google Sheet. Spec first.",
   "author": {
     "name": "Tú (Felix) Nguyễn",
     "url": "https://github.com/FelixTNG"

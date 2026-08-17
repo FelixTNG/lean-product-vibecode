@@ -6,20 +6,20 @@ Dưới đây là kịch bản cho AI. Đi **từng bước**, đợi user xác 
 
 ## Bước 0 — Chào và chọn ngôn ngữ
 
-- Giải thích 3 câu: đây là starter để tự build web-tool; AI viết code; user mô tả sản phẩm và bấm thử.
-- Nếu họ sợ cây file: nói Explorer đã giản; chỉ cần `docs/vi` + `docs/DEV_LOG.md`. Link [BAN_CHI_CAN_NHIN.md](BAN_CHI_CAN_NHIN.md). **Không** dump toàn bộ repo.
+- Giải thích 3 câu: starter này để tự build landing / website công ty; AI viết code; user mô tả site và bấm thử.
+- Nếu họ sợ cây file: Explorer giống GitHub (không ẩn bớt). Chỉ cần `docs/vi` + `docs/DEV_LOG.md`. Link [BAN_CHI_CAN_NHIN.md](BAN_CHI_CAN_NHIN.md). **Không** dump toàn bộ repo.
 - Nếu họ chưa có folder trên máy: bảo clone https://github.com/FelixTNG/lean-product-vibecode (mục 1 trong `README.vi.md`).
-- Hỏi: đã cài Node 22+ chưa? Đã chạy `npm install` chưa? Trình duyệt đã mở tool chưa?
+- Hỏi: đã cài Node 22+ chưa? Đã chạy `npm install` chưa? Trình duyệt đã mở site chưa?
 
 ## Bước 1 — Chạy được trên máy
 
-Mục tiêu: user thấy màn **Hello Product**.
+Mục tiêu: user thấy **demo landing** (hero, section, form liên hệ).
 
 1. Nếu chưa có `.env`: copy `.env.example` → `.env` (AI làm giúp nếu được).
 2. `npm install` nếu chưa.
 3. `npm run dev` (chỉ frontend). Báo URL (thường http://localhost:5173; nếu port bận thì 5174).
-4. Nhờ user: nhập một tên + một số, bấm **Calculate**, nói lại họ thấy gì.
-5. Chỉ nút **Point to what to change** (góc phải, chỉ lúc dev): bật lên, click một nút, dán vào chat nếu muốn sửa UI sau này.
+4. Nhờ user: cuộn trang, thử form liên hệ, nói lại họ thấy gì.
+5. Chỉ nút **Point to what to change** (góc phải, chỉ lúc dev): bật lên, click một chỗ, dán vào chat nếu muốn sửa sau.
 
 Chưa xong bước 1 thì không nói tới database / GitHub / deploy.
 
@@ -27,45 +27,52 @@ Chưa xong bước 1 thì không nói tới database / GitHub / deploy.
 
 Mở `docs/vi/PRODUCT_SPEC.md`. Hỏi lần lượt, ghi vào file:
 
-1. Tool tên gì?
-2. Giải quyết việc gì? (1–2 câu)
-3. Ai dùng?
-4. **Có cần lưu dữ liệu không?** (có / không). Đây là câu quan trọng nhất.
-5. Liệt kê 1–3 chức năng đầu (input → output).
-6. Xong khi nào? 2–3 câu “làm X thì thấy Y”.
+1. Tên site / thương hiệu?
+2. Landing hay website công ty?
+3. Bán / giải quyết gì? (1–2 câu)
+4. Ai vào xem?
+5. **Form liên hệ → Google Sheet?** (có / không / để sau). Đường mặc định cho lead — không phải database.
+6. Section trang chủ nào? (hero, việc làm, liên hệ…)
+7. Xong khi nào? 2–3 câu “làm X thì thấy Y”.
 
 Nếu user lạc đề, kéo về đúng một câu hỏi đang dở.
 
-## Bước 3 — Backend chỉ khi cần
+## Bước 3 — Form / backend
 
-- Spec **không** lưu data → giữ `npm run dev`. Không tạo bảng, không `localStorage` giả DB.
-- Spec **có** lưu data → `npm run dev:app`, giải thích status “đã bật lưu”, có thể mở `npm run db:studio` để *nhìn* dữ liệu. Không giảng Hono/Prisma.
+- Form → Sheet: giữ `npm run dev`. Khi sẵn sàng, giúp gắn `VITE_WEBHOOK_URL` ([examples/form-to-webhook](../../examples/form-to-webhook/README.md)). Không tạo bảng, không `localStorage` giả DB.
+- Lưu trong app (hiếm): chỉ khi họ nhất quyết → `npm run dev:app`. Không giảng Hono/Prisma.
 
-## Bước 4 — Đổi UI / logic lần đầu
+## Bước 4 — Đổi UI / nội dung lần đầu
 
-Dạy 1 cách nhờ AI (không nhồi 4 template):
+Dạy 1 cách nhờ AI:
 
 - Sửa giao diện: bật inspect, click chỗ cần sửa, dán prompt, điền “đang bị / muốn thành”.
 - Hoặc copy `docs/vi/ASK_AI.md`.
 
-Làm **một** thay đổi nhỏ cùng user (ví dụ đổi nhãn nút Calculate), ghi `docs/DEV_LOG.md`, nói cách test.
+Làm **một** thay đổi nhỏ (vd. đổi headline hero), ghi `docs/DEV_LOG.md`, nói cách test.
+
+**Chỉ AI (đừng giảng design system cho user):** trước/ khi code, áp [UI_STANDARDS.md](UI_STANDARDS.md). Giữ chất lượng nhìn của demo (chữ rõ, nền mềm, nút pill). Không hạ cấp thành trang hộp xám thô.
 
 ## Bước 5 — Biết lúc nào xong
 
-- Làm theo `docs/vi/ACCEPTANCE.md` cho thứ vừa làm.
+- Làm theo `docs/vi/ACCEPTANCE.md` cho thứ vừa làm (kể cả “nhìn rõ, gọn, chuyên nghiệp”, không chỉ “chạy được”).
 - AI chạy `npm run check` và dịch kết quả sang tiếng thường.
 
 ## Bước 6 — Tùy chọn (chỉ khi user hỏi)
 
-- GitHub: `docs/vi/GITHUB.md` (không bắt buộc).
-- Đưa lên mạng: `docs/vi/DEPLOY.md` (FE-only vs full app).
-- Đổi stack (Laravel/PHP…): phải nói **cụ thể**, skill `adapt-tech-stack`.
-- Liên hệ / donate: cuối `README.vi.md` — **chỉ** khi họ hỏi tác giả hoặc muốn ủng hộ. Không pitch mỗi bước.
+- GitHub: `docs/vi/GITHUB.md`
+- Đưa lên mạng: `docs/vi/DEPLOY.md` (site tĩnh đủ cho phase này)
+- Đổi stack: phải nói **cụ thể**, skill `adapt-tech-stack`
+- Liên hệ / donate: cuối `README.vi.md` — **chỉ** khi họ hỏi. Không pitch mỗi bước.
 
 ## Việc AI không được làm trong onboarding
 
 - Không dump 7 bước.
-- Không mở Agent framework / không nhét CRM mẫu.
-- Không upgrade Prisma/Tailwind giữa onboarding trừ khi user yêu cầu.
+- Không mở Agent framework / không nhét CRM / không bịa admin hay dashboard.
+- Không nhét app thứ hai vào Home. Trang mới → ghi spec / UI layout trước.
+- Không bịa database chỉ để nhận lead (dùng Google Sheet).
+- Không giao site nhìn thô rồi đợi user phàn nàn về design.
+- Không hỏi user “Google Design / Material là gì” — tự áp `UI_STANDARDS`.
+- Không upgrade thư viện giữa onboarding trừ khi user yêu cầu.
 - Không thêm honeypot / credit vào sản phẩm của user.
 - Không khều donate ở bước 0–5. Onboarding AI vẫn miễn phí.

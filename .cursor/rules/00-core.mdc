@@ -8,3 +8,5 @@ Follow AGENTS.md. Do not put the whole app in one HTML file. Split UI into src/c
 Default stack: Vite + React + TypeScript + Tailwind. Backend is Hono + Prisma + SQLite, opt-in via npm run dev:app.
 
 Every important control needs a stable data-feature attribute. Prefer data-feature over Tailwind class names when editing UI.
+
+Do not invent admin/dashboard/CRM. One job per screen; never bolt a second app onto Home. This phase: landing/company site; contact form → Google Sheet. Always apply docs/*/UI_STANDARDS.md (demo craft is the floor; do not wait for the user to ask for “Google Design”).

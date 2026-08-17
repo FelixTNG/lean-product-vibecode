@@ -1,6 +1,6 @@
 # Current stack
 
-You **don’t need** this file to use the tool. It’s for the AI / if you’re curious.
+You **don’t need** this file to use the site. It’s for the AI / if you’re curious.
 
 Update this file whenever `adapt-tech-stack` runs.
 
@@ -11,10 +11,13 @@ Target: **latest stable** on npm `latest` tag (not beta/rc), so we do not redo m
 | Layer | Package (stable) |
 |---|---|
 | UI | Vite 8 + React 19 + TypeScript **6.0.3** + Tailwind CSS **v4** (`@tailwindcss/vite`) |
-| API (opt-in) | Hono 4 + `@hono/node-server` (port 8787) |
-| DB (opt-in) | Prisma ORM **7** + `@prisma/adapter-better-sqlite3` + SQLite `data/app.db` |
+| Leads (default) | `VITE_WEBHOOK_URL` → Google Sheet / Make / n8n |
+| API (opt-in, rare) | Hono 4 + `@hono/node-server` (port 8787) |
+| DB (opt-in, rare) | Prisma ORM **7** + `@prisma/adapter-better-sqlite3` + SQLite `data/app.db` |
 | Production DB | Same Prisma schema; `DATABASE_URL` → Postgres + `@prisma/adapter-pg` when you ship |
-| Integrations | optional `VITE_WEBHOOK_URL` |
+
+UI checklist: `docs/en/UI_STANDARDS.md` (Google Design / M3 spirit → Tailwind). No Material Web package.
+API checklist (only when `server/` is on): `docs/en/BACKEND_STANDARDS.md` (AIP spirit + OWASP + 12-factor).
 
 ## License / cost
 
@@ -30,8 +33,8 @@ You only pay if you choose a paid host or a paid managed database.
 
 | Intent | Command |
 |---|---|
-| Frontend only | `npm run dev` |
-| Frontend + API + SQLite | `npm run dev:app` |
+| Landing / company site | `npm run dev` |
+| Frontend + API + SQLite (rare) | `npm run dev:app` |
 | Lint + types + tests + build | `npm run check` |
 | Browse database | `npm run db:studio` |
 | Apply migrations | `npm run db:deploy` |
@@ -40,5 +43,5 @@ You only pay if you choose a paid host or a paid managed database.
 
 1. `npm run check` is green
 2. Follow `docs/en/ACCEPTANCE.md` or `docs/vi/ACCEPTANCE.md`
-3. With backend on, Prisma Studio shows the saved row
+3. Form → Sheet gets a row when webhook is set
 4. `docs/DEV_LOG.md` lists the files for each **product** feature (not starter changelog)

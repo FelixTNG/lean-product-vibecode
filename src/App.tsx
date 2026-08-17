@@ -1,29 +1,39 @@
-import { useState } from "react";
-import { BackendStatus } from "@/components/BackendStatus";
-import { Header } from "@/components/Header";
-import { InputForm } from "@/components/InputForm";
-import { ResultCard } from "@/components/ResultCard";
-import type { HelloInput, HelloResult } from "@/types";
-
-function computeResult(input: HelloInput): HelloResult {
-  return {
-    greeting: `Hello, ${input.name}.`,
-    doubled: input.value * 2,
-  };
-}
+import { ContactForm } from "@/components/ContactForm";
+import { ContentSection } from "@/components/ContentSection";
+import { Hero } from "@/components/Hero";
+import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
 
 export default function App() {
-  const [input, setInput] = useState<HelloInput | null>(null);
-  const result = input ? computeResult(input) : null;
-
   return (
-    <div className="min-h-screen" data-feature="home-screen" data-screen="Home" data-log="LOG-001">
-      <Header />
-      <main className="mx-auto max-w-3xl space-y-4 px-4 py-6">
-        <BackendStatus />
-        <InputForm onSubmit={setInput} />
-        {input && result ? <ResultCard input={input} result={result} /> : null}
+    <div
+      className="min-h-screen bg-surface text-on-surface"
+      data-feature="home-screen"
+      data-screen="Home"
+      data-log="LOG-004"
+    >
+      <SiteHeader />
+      <main>
+        <Hero />
+        <ContentSection
+          id="what-we-do"
+          dataFeature="section-what-we-do"
+          tone="bright"
+          eyebrow="What we do"
+          title="Help non-tech teams ship a public site with AI."
+          body="Describe the brand, sections, and contact flow. The AI builds; you click and correct. Spec first, one change at a time."
+        />
+        <ContentSection
+          id="why-us"
+          dataFeature="section-why-us"
+          tone="soft"
+          eyebrow="Why us"
+          title="Clear structure beats a single messy HTML file."
+          body="Responsive layout, a short UI checklist, and a contact form that can land in Google Sheets — without inventing an admin panel on the homepage."
+        />
+        <ContactForm />
       </main>
+      <SiteFooter />
     </div>
   );
 }

@@ -1,13 +1,22 @@
-# What gets saved?
+# Where do leads go?
 
-Default: **nothing**. Close the laptop and the last calculation is gone.
+Default: **Google Sheet** via the contact form webhook (`VITE_WEBHOOK_URL`). Nothing is stored in an app database.
 
-When you tick “save data” and run `npm run dev:app`, the tool can remember things. Write here **what you** want remembered, in plain words:
+Write here what each form row should contain, in plain words:
 
 - [e.g. full name]
 - [e.g. email]
-- [e.g. last result]
+- [e.g. message]
+- [e.g. submitted at]
 
-The AI turns this into storage. You don’t need SQL.
+Recipe: [examples/form-to-webhook](../../examples/form-to-webhook/README.md).
 
-Sending to Google Sheets / Make? Put the link in [PRODUCT_SPEC.md](PRODUCT_SPEC.md) — that’s *sending out*, not saving here.
+## In-app database (rare)
+
+Only if the user later needs data inside the product (not just Sheet leads), tick this and run `npm run dev:app`:
+
+- [ ] We need in-app save / edit / delete
+
+Then list fields here. The AI turns them into storage. You don’t need SQL.
+
+AI: follow [BACKEND_STANDARDS.md](BACKEND_STANDARDS.md) when implementing.

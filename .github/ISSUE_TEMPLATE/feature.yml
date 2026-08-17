@@ -27,7 +27,7 @@ body:
     id: element
     attributes:
       label: Which spot (button name or what you see)
-      placeholder: Calculate button / greeting text
+      placeholder: Hero headline / contact Send message button
   - type: textarea
     id: wrong
     attributes:

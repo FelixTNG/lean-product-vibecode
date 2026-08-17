@@ -3,4 +3,6 @@ description: Backend and database are optional until the spec needs them
 alwaysApply: true
 ---
 
-npm run dev is frontend only. Use npm run dev:app only when the spec needs persistence, auth, or a server API. Do not invent database tables for compute-only tools. Do not fake a backend with localStorage. Webhooks are optional integrations, not a database.
+npm run dev is frontend only. Use npm run dev:app only when the spec needs persistence, auth, or a server API. Do not invent database tables for compute-only tools or contact leads (use Google Sheet). Do not fake a backend with localStorage. Webhooks are optional integrations, not a database.
+
+When editing server/ or Prisma, follow docs/en/BACKEND_STANDARDS.md (or docs/vi) at the matching level: 0 = no server; 1 = validate + REST; 2 = CORS allowlist when live; 3 = auth/RBAC only if the spec names roles. Do not over-apply. Do not vendor AIP/OWASP docs into the repo.

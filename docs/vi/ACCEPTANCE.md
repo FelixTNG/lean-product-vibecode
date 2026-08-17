@@ -1,10 +1,15 @@
 # Xong chưa?
 
-Đánh dấu khi đúng. Tool mẫu (Hello Product):
+Tick khi đúng. Demo starter (Northwind Landing):
 
-- [ ] Gõ `npm run dev` → thấy trang Home
-- [ ] Nhập tên + số → bấm **Calculate** → thấy lời chào và số nhân đôi
-- [ ] Tắt máy, mở lại → **không** cần nhớ dữ liệu cũ (mặc định)
-- [ ] Bật **Point to what to change** → click một nút → copy được đoạn nhờ AI
+- [ ] Chạy `npm run dev` → thấy landing (hero, section, liên hệ)
+- [ ] Thu hẹp cửa sổ → trên cỡ điện thoại vẫn đọc được
+- [ ] Trang nhìn rõ, gọn, chuyên nghiệp (khoảng trắng thoáng, chữ dễ đọc, nút chính dễ thấy) — không phải layout hộp xám chật
+- [ ] Điền form → **Send message** → thấy thông báo rõ (thành công hoặc “chưa gắn Sheet”), không bị treo
+- [ ] Đã gắn `VITE_WEBHOOK_URL` → Google Sheet có thêm một dòng
+- [ ] Bật **Point to what to change** → click một chỗ → có đoạn nhờ AI
+- [ ] Không có admin / dashboard nhét trên Home
 
-Mỗi việc mới, thêm 2–3 dòng: *làm X thì thấy Y*.
+Mỗi section / trang mới: thêm 2–3 dòng *làm X thì thấy Y*.
+
+(AI: chất lượng nhìn đối chiếu `UI_STANDARDS.md`. User không cần biết jargon design.)

@@ -1,11 +1,8 @@
-export type HelloInput = {
+export type ContactPayload = {
   name: string;
-  value: number;
-};
-
-export type HelloResult = {
-  greeting: string;
-  doubled: number;
+  email: string;
+  message: string;
+  submittedAt: string;
 };
 
 export type HealthResponse = {

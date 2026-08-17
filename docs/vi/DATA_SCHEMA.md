@@ -1,13 +1,22 @@
-# Lưu dữ liệu gì?
+# Lead đi đâu?
 
-Mặc định: **không lưu**. Tắt máy là mất số vừa tính.
+Mặc định: **Google Sheet** qua webhook form liên hệ (`VITE_WEBHOOK_URL`). Không lưu database trong app.
 
-Khi bạn tick “cần nhớ dữ liệu” và chạy `npm run dev:app`, tool mới có chỗ lưu. Ghi ở đây **bạn** muốn nhớ gì, tiếng thường:
+Ghi ở đây mỗi dòng form cần những gì, tiếng thường:
 
 - [vd. họ tên]
 - [vd. email]
-- [vd. kết quả tính]
+- [vd. nội dung]
+- [vd. thời gian gửi]
 
-AI sẽ biến thành bảng trong máy. Không cần biết SQL.
+Cách làm: [examples/form-to-webhook](../../examples/form-to-webhook/README.md).
 
-Gửi sang Google Sheet / Make? Ghi link vào [PRODUCT_SPEC.md](PRODUCT_SPEC.md) — đó là *gửi đi*, không thay chỗ lưu.
+## Database trong app (hiếm)
+
+Chỉ khi sau này cần dữ liệu **trong** sản phẩm (không chỉ Sheet), tick và chạy `npm run dev:app`:
+
+- [ ] Cần lưu / sửa / xóa trong app
+
+Rồi liệt kê ô cần nhớ. AI lo chỗ lưu. Bạn không cần SQL.
+
+AI: khi code, theo [BACKEND_STANDARDS.md](BACKEND_STANDARDS.md).

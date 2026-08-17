@@ -1,35 +1,37 @@
-# Tool này làm gì?
+# Site này là gì?
 
-Điền chỗ trống. AI có thể hỏi và ghi giúp. Viết tool **của bạn**, không copy ví dụ.
+Điền chỗ trống. AI có thể hỏi và ghi giúp. Viết **landing hoặc website công ty của bạn** — không phải CRM / admin.
 
 ## 1. Mục tiêu
 
-- Tên: [ ]
-- Giải quyết việc gì? (1–2 câu) [ ]
-- Ai dùng? [ ]
+- Tên site / thương hiệu: [ ]
+- Landing hay website công ty? [ ]
+- Giải quyết / bán gì? (1–2 câu) [ ]
+- Ai vào xem? [ ]
 
-## 2. Có cần nhớ dữ liệu sau khi tắt máy không?
+## 2. Form liên hệ → Google Sheet?
 
-- [ ] Không — chỉ tính / hiện ra (`npm run dev`)
-- [ ] Có — lưu lại để lần sau còn (`npm run dev:app`)
+- [ ] Có — lead đổ Google Sheet (mặc định). Dán URL Apps Script / webhook vào `.env` (`VITE_WEBHOOK_URL`)
+- [ ] Chưa cần form
+- [ ] Cách khác (nói rõ): [ ]
 
-## 3. Màn hình & nút
+**Đừng** bật database trong app chỉ để nhận lead. Phase này Sheet là đủ.
 
-- Màn 1: [vd. Trang chủ]
-- Người dùng làm gì → thấy gì: [ ]
+## 3. Trang & section
 
-## 4. Thu thập gì? Gửi đi đâu?
+Mỗi trang/section một việc. **Đừng** bảo AI làm “admin” nếu chưa cần và chưa ghi tên ở đây.
 
-- Ô cần nhập: [vd. tên, email]
-- Lưu trên máy / trên mạng: [không / có]
-- Gửi sang chỗ khác (Sheet, Make…): [link hoặc không]
+- Section trang chủ: [vd. Hero, Việc chúng tôi làm, Vì sao chọn, Liên hệ]
+- Trang thêm (nếu có): [vd. Giới thiệu — trang riêng, không nhét vào Home]
+- Khách làm gì → thấy gì: [ ]
 
-## 5. Giao diện
+## 4. Giao diện
 
-- Cảm giác: [gọn / màu thương hiệu]
+- Màu / cảm giác: [gọn / màu thương hiệu]
+- Theo [UI_STANDARDS.md](UI_STANDARDS.md) (hierarchy rõ, mobile OK)
 - Dùng trên: [điện thoại + máy tính]
 
-## 6. Xong khi nào?
+## 5. Xong khi nào?
 
 Viết 2–3 dòng: *làm X thì thấy Y*.
 

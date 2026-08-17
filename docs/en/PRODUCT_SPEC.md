@@ -1,35 +1,37 @@
-# What does this tool do?
+# What is this site?
 
-Fill the blanks. The AI can ask and write this for you. Describe **your** tool, not a sample CRM.
+Fill the blanks. The AI can ask and write this for you. Describe **your** landing or company site — not a CRM or admin app.
 
 ## 1. Goal
 
-- Name: [ ]
-- What problem? (1–2 sentences) [ ]
-- Who uses it? [ ]
+- Site name / brand: [ ]
+- Landing page or company website? [ ]
+- What problem or offer? (1–2 sentences) [ ]
+- Who visits? [ ]
 
-## 2. Should data still be there after you close the laptop?
+## 2. Contact form → Google Sheet?
 
-- [ ] No — just calculate / show (`npm run dev`)
-- [ ] Yes — save it for next time (`npm run dev:app`)
+- [ ] Yes — leads go to a Google Sheet (default). Put the Apps Script / webhook URL in `.env` as `VITE_WEBHOOK_URL`
+- [ ] No form yet
+- [ ] Something else (say what): [ ]
 
-## 3. Screens & actions
+Do **not** turn on an in-app database just to catch leads. Sheet is enough for this phase.
 
-- Screen 1: [e.g. Home]
-- User does this → sees that: [ ]
+## 3. Pages & sections
 
-## 4. What do you collect? Where does it go?
+One job per page/section. Do **not** ask the AI for “admin” unless you really need it and name it here.
 
-- Fields: [e.g. name, email]
-- Save it: [no / yes]
-- Send somewhere else (Sheet, Make…): [URL or no]
+- Home sections: [e.g. Hero, What we do, Why us, Contact]
+- Extra pages (optional): [e.g. About — own page, not under Home]
+- Visitor does this → sees that: [ ]
 
-## 5. Look & feel
+## 4. Look & feel
 
-- Style: [simple / brand colors]
+- Brand colors / tone: [simple / brand colors]
+- Follow [UI_STANDARDS.md](UI_STANDARDS.md) (clear hierarchy, mobile OK)
 - Devices: [phone + computer]
 
-## 6. Done when?
+## 5. Done when?
 
 Write 2–3 lines: *do X, see Y*.
 
